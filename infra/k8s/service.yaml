@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: pedantic-mestorf-0e56e80b37-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: pedantic-mestorf-0e56e80b37
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
